@@ -1,0 +1,1 @@
+var e={pieces:[[`ring`,0,2,2,16,7,8,3],[`shadow.man`,0,22,2,12,3,5,1],[`shadow.woman`,0,54,2,10,3,4,1],[`shadow.teenM`,0,68,2,10,3,4,1],[`shadow.teenF`,0,82,2,10,3,4,1],[`shadow.boy`,0,96,2,10,3,4,1],[`shadow.girl`,0,110,2,10,3,4,1],[`shadow.baby`,0,124,2,10,3,4,1],[`shadow.elderM`,0,38,2,12,3,5,1],[`shadow.elderF`,0,138,2,10,3,4,1]],glows:{}};export{e as default};
